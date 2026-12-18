@@ -12,8 +12,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://prdownloads.sourceforge.net/tcl/tk8.6.18-src.tar.gz",
-            "sha256": "95cd528a80f5e4bdb557af9b14a7197d6860793a3894e25e7c9fad2ed05d4c3c",
+            "url": "https://prdownloads.sourceforge.net/tcl/tk8.6.19-src.tar.gz",
+            "sha256": "819e4b60ff0ff37595673d69848a90377503366728a310ec9c7af0ef4eb7d013",
             "x-checker-data": {
                 "type": "anitya",
                 "project-id": 4941,
