@@ -8,8 +8,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://prdownloads.sourceforge.net/tcl/tcl8.6.18-src.tar.gz",
-            "sha256": "14f9af32b1767ff718477a8f974ad03c34341097e6b43f4ce54644ee974e268e",
+            "url": "https://prdownloads.sourceforge.net/tcl/tcl8.6.19-src.tar.gz",
+            "sha256": "667c2d3302c90d9d8c7285a3de744ee8ad97e725b959b4049a0f45a1d7a65238",
             "x-checker-data": {
                 "type": "anitya",
                 "project-id": 4941,
