@@ -53,8 +53,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/git-cola/git-cola.git
-        tag: v4.20.1
-        commit: 2ca16705c4843c01eadcb7c01a4ae841e674d781
+        tag: v4.21.0
+        commit: e7381b417d314c35fb4b815faa8f7adf659d75cf
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
