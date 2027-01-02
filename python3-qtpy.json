@@ -7,8 +7,8 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/69/76/37c0ccd5ab968a6a438f9c623aeecc84c202ab2fabc6a8fd927580c15b5a/QtPy-2.4.3-py3-none-any.whl",
-            "sha256": "72095afe13673e017946cc258b8d5da43314197b741ed2890e563cf384b51aa1",
+            "url": "https://files.pythonhosted.org/packages/74/06/91cd6a96643a8578eac835431d816e7c8dc0992cb6cff1c0d4880a93e11a/qtpy-2.5.0-py3-none-any.whl",
+            "sha256": "760b27237ddbf15ea300655203f6f814841958138ee30e41becd3a4a863727eb",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "qtpy",
